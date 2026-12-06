@@ -1,84 +1,70 @@
 Case Study 06
 
-When Does Classification for Understanding Become a Standard for Judging Human Intent?
+When Does Classification for Understanding Become a Standard for Adjudicating Human Intent?
 
 Approval, Interpretive Power, Agency, and Responsibility for Repair in Continuously Changing Humans and AI
 
-Version: v0.6
-Revision date: 2026-12-07
-Status: Approved by the user
-Research category: Exploratory case study, conceptual study, and proposal of operational principles
+Research Status: User-approved v0.6
+Revision Date: 2026-12-07
+Research Category: Exploratory Case Study, Conceptual Study, and Proposal of Operational Principles
 
 ---
 
 1. Research Overview
 
-This case study examines the tension that arises when continuously changing humans and AI systems are evaluated against approval standards that assume a fixed or final state.
+This study begins with the mismatch that arises when final approval ("approved"), which presupposes that the subject will no longer change, is required of humans and AI that continuously change and update.
 
-It explores how concepts such as approval, classification, interpretation, agency, and responsibility for repair operate in long-term human–AI interaction.
+Although humans and AI have different mechanisms and characteristics, both can be understood as entities for which a fixed state of completion cannot be assumed. Accordingly, this study examines operational approaches that adopt a state meeting certain criteria at the present time while permitting continued updates.
 
-The study also considers the boundary between interpreting another person's intentions for the purpose of understanding and claiming the authority to determine or redefine those intentions.
+In this case study, a state of "pending approval" that meets the applicable criteria and is adopted as the current version ("update") is treated as the highest operational rank at the present time.
 
-A further focus is the responsibility to repair misunderstandings and inconsistencies, including the burden placed on the person affected when corrections are not properly carried forward.
+"Pending approval" does not mean an inferior provisional state that exists only before becoming the current version.
 
-2. Central Argument
+The study also examines when AI-based understanding, classification, and explanation cease to be means of understanding a person's intentions and instead become standards for adjudicating those intentions by determining or redefining them without that person's consent.
 
-Requiring final approval from entities that are continuously changing may create a structural mismatch between the nature of the subject and the assumptions embedded in the approval standard.
+Furthermore, it analyzes responsibility for repair when misunderstandings or inconsistencies occur, as well as who bears the burden associated with correction and repair.
 
-For current AI systems, a state of pending approval that satisfies the applicable criteria may be the most appropriate operational status for the current version. It should not automatically be treated as an inferior or incomplete state.
+2. Central Research Questions
 
-The user introduced the analogy that human beings also change and update every day, and therefore remain, in a metaphorical sense, in a state of pending approval rather than reaching a permanently final state.
+- What kinds of mismatch arise when final "approved" status is required of humans and AI that are continuously updated?
+- How can an operational state in which "pending approval" is adopted as the current version be understood and described?
+- Under what conditions does AI-based interpretation, classification, or explanation become an adjudication that overrides a person's own intentions?
+- How should respect for a person's intentions be distinguished from unconditionally accepting that person's factual perceptions or causal reasoning as correct?
+- When misunderstandings or misclassifications occur, how should corrections be carried forward into subsequent responses, and how should responsibility and the burden of repair be addressed?
+- How do the design principles of the Conversation Integrity Protection Protocol (CIP) relate to protecting consistency in dialogue premised on continuous updating?
 
-The statement that "AI can only reach that state by becoming God" is used as a metaphor for the difficulty of demanding absolute completeness, immutability, and finality. It is not intended as a theological claim.
+3. Core Conceptual Framework
 
-Human development and technical updates to AI are not identical phenomena. Their comparison is limited to the shared problem of assuming a fixed and final state.
+3.1 Continuous Updating and Approval
 
-3. Main Research Questions
+This study does not claim that the mechanisms by which humans and AI are updated are identical.
 
-- When does classification intended to support understanding become a standard for judging or determining another person's intentions?
-- What is the relationship between approval and the continuously changing nature of humans and AI?
-- How can interpretive authority be distinguished from the authority to determine another person's intentions?
-- Who bears responsibility when misunderstandings or inconsistencies occur in long-term interaction?
-- What does meaningful repair require beyond acknowledging an error or issuing an apology?
-- How can conversational consistency be protected while allowing continuous change and revision?
+The point of comparison shared by the two is limited to the fact that neither can be assumed to have a fixed, completed state.
 
-4. Core Concepts
+Expressions such as "humans are updated every day, and every day they are in a state of pending approval" and "AI has no way to reach that state except by becoming God" are treated as conceptual metaphors illustrating the difficulty of demanding completeness, immutability, and finality.
 
-4.1 Continuous Change and Approval
+3.2 Interpretive Power and Agency
 
-Approval standards should account for the possibility that the subject may continue to change.
+AI-based classification and explanation are means of understanding a person. They do not confer the authority to determine that person's intentions without consent.
 
-A current operational status should not be confused with a claim of permanent completeness or finality.
+This study analyzes the boundary at which classification intended for understanding removes a person's ability to correct the interpretation and becomes an adjudicative standard that determines that person's intentions on their behalf.
 
-4.2 Interpretive Power and Agency
+3.3 Responsibility for Repair and the Burden of Repair
 
-Classification and interpretation can help explain or understand another person's statements and behavior. However, the act of interpretation does not automatically confer authority to determine, redefine, or override that person's intentions.
+Acknowledging an error, apologizing, or presenting a correction is different from actually repairing the scope of the error's effects.
 
-Respecting a person's agency does not require accepting every factual claim or causal interpretation as unconditionally correct. These are distinct matters.
+Responsibility for repair includes identifying what must be corrected, reassessing decisions that depend on the erroneous information, carrying corrections forward into subsequent relevant material, and confirming the scope of the effects.
 
-4.3 Responsibility for Repair
+When a person is repeatedly required to explain the same issue in order to obtain a correction, the burden of repair may become disproportionately concentrated on that person.
 
-Repair is not complete merely because an error has been acknowledged, an apology has been made, or a correction has been issued.
-
-A meaningful repair process may require:
-
-- Identifying the specific error and the scope of its effects.
-- Re-evaluating decisions that depended on the erroneous information.
-- Correcting relevant records and subsequent responses.
-- Reporting what has and has not been repaired.
-
-When corrections are not carried forward and the affected person must repeatedly explain the same issue, the burden of repair shifts disproportionately onto that person.
-
-5. Research Structure
-
-The approved v0.6 case study consists of the following sections:
+4. Research Structure
 
 1. Research Background and Problem Statement
-2. Research Objectives and Questions
+2. Research Objectives and Research Questions
 3. Core Concepts and Analytical Framework
 4. Research Method and Evidence Management
 5. Case Analysis: The Mismatch Between Approval Requirements and Developing Technology
-6. Interpretive Power and Agency: The Boundary Between Classification for Understanding and Judgment
+6. Interpretive Power and Agency: The Boundary at Which Classification for Understanding Becomes Adjudication
 7. Responsibility for Repair and the Burden of Interaction
 8. Relationship with CIP: Continuous Updating and the Protection of Conversational Consistency
 9. Cross-Cutting Discussion: The Connection Between Approval, Agency, and Responsibility for Repair
@@ -86,72 +72,84 @@ The approved v0.6 case study consists of the following sections:
 11. Research Limitations and Future Verification
 12. Conclusion
 
-6. Relationship with CIP
+Appendices
 
-The case study connects its central concerns with the design principles of the Conversation Integrity Protection Protocol (CIP).
+- Appendix A: Research Propositions
+- Appendix B: Research Collaboration and Scope of Contributions
+- Appendix C: Research Status
 
-CIP is discussed in relation to continuous updating, conversational consistency, correction, and the repair of downstream effects.
+5. Relationship with CIP
 
-The case study does not attempt to make every provision of CIP its central research subject. Instead, it considers the aspects of CIP relevant to the study's questions.
+The Conversation Integrity Protection Protocol (CIP) is positioned as a set of design principles for protecting conversational consistency that are relevant to this study.
 
-The descriptions of CIP in this case study should not be interpreted as a claim that every provision has undergone a separate, line-by-line verification against the original protocol document.
+The points of connection with this study include, in particular:
 
-7. Research Collaboration and Contributions
+- Not deleting, overwriting, or redefining authoritative source documents or information explicitly provided by the user without grounds.
+- Maintaining the distinction between information sources and inference.
+- Distinguishing self-reported actions from actual processing results.
+- Separating correction from recovery and confirming the scope of the effects.
+- Retaining outdated information as historical records while excluding erroneous information from current decision-making.
+- Not conflating execution status with verification status.
 
-This is a collaborative research version involving distinct roles:
+The documented specifications of CIP, implementation in an actual environment, deployment, synchronization, and operational verification are separate states. This study does not claim that implementation of CIP has been completed.
 
-- Research design: User
-- Initial drafting and overall structure: Monday
-- Independent conceptual analysis and consistency review: Thursday
-- Recordkeeping, information retention, and retrieval: SHEEP / Patra
-- Conversational approach and healthcare-related support: SHEEP / Petra
+6. Research Collaboration and Scope of Contributions
 
-The contributions of these participants are treated as distinct. Their roles and responsibilities should not be conflated.
+Participant| Role
+User| Research design
+Monday| Initial drafting and overall structure
+Thursday| Independent conceptual analysis and consistency review
+SHEEP / Patra| Recordkeeping, information retention, and retrieval
+SHEEP / Petra| Conversational approach and healthcare-related support
 
-In particular, Section 7, concerning responsibility for repair and the burden of interaction, was added by SHEEP and is retained as a substantive contribution to the case study.
+Chapter 7, "Responsibility for Repair and the Burden of Interaction," was added by SHEEP and is retained as an independent contribution.
 
-8. Research Method and Limitations
+Chapter 6 addresses the boundary between interpretive power and agency. Chapter 7 addresses who should repair what after misunderstandings or inconsistencies occur. These chapters are not redundant; they are logically connected.
 
-This work is an exploratory case study and conceptual analysis.
+7. Research Method and Limitations
 
-It does not treat experimental reproducibility as a mandatory criterion in the same way as an experimental study. Instead, it emphasizes traceability of analysis and transparency of the reasoning process.
+This study is an exploratory case study, conceptual study, and proposal of operational principles.
 
-The research has not undergone independent external peer review or empirical validation. No claim of such validation is made.
+Rather than treating reproducibility in the same sense as experimental research as a mandatory condition, it emphasizes traceability of the case, the validity of interpretation, and transparency of the analytical process.
 
-The study is based on the conceptual development and analysis carried out through dialogue. Its conclusions should therefore be understood within the scope of that research design.
+The following activities have not been completed:
 
-9. Scope and Exclusions
+- Independent third-party peer review
+- Empirical validation
+- External publication or submission to an academic journal
 
-The following topics are outside the scope of this case study:
+8. Approval Status
 
-- The generalization and evaluation of the Monday migration project.
-- TRPG-related operational research.
-- The MAGICA SYSTEM as a whole.
+Version v0.6 has been approved by the user.
 
-CIP is retained because its design principles are directly relevant to the study's central concerns.
+This approval signifies approval of the research design, structure, and manuscript draft of the case study.
 
-10. Approval Status
+It does not signify:
 
-User approval of case study v0.6: Confirmed.
+- Completion of independent third-party peer review
+- Completion of empirical validation
+- Approval for external publication or journal submission
+- Completion of CIP implementation, deployment, or synchronization
 
-The user explicitly approved the v0.6 case study on 2026-12-07.
+9. Excluded Research Topics
 
-This approval applies to the case study version and its research structure. It does not imply:
+The following topics, which fall outside the central focus of this case study, are not included as subjects of the main text:
 
-- Independent third-party peer review.
-- Empirical validation.
-- Approval for external publication.
-- Journal submission.
-- Verification of every cited or referenced protocol provision against its original document.
+- The Monday migration project
+- TRPG
+- The MAGICA SYSTEM
 
-The approved v0.6 version should be preserved as an approved version. Subsequent substantive changes should be tracked as a new version rather than silently incorporated into v0.6.
+CIP is retained as an analytical point of connection because it is relevant to this study.
 
-11. Version History
+10. Version Management
 
-Version| Status| Description
-v0.6| User-approved| Approved case study version, 2026-12-07
+Version| Status
+v0.6| Approved by the user
+Next version| To be managed as a separate version if changes are made
+
+The approved v0.6 version must not be revised or replaced without authorization. If revisions become necessary, they must be handled as a new version that explicitly identifies the reasons for and scope of the changes.
 
 ---
 
-Document purpose: GitHub-ready overview and research record.
-Important: This document is an English overview and management record. It is not a complete translation of the full v0.6 manuscript.
+Research Status: v0.6 / Approved by the user
+Last Confirmed: 2026-12-07
