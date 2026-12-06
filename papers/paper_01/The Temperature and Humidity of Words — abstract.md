@@ -1,11 +1,9 @@
 # Abstract
 
-This paper examines how words used in human–AI dialogue can carry experiential qualities that are not fully preserved through literal or dictionary-level translation.
+This report presents an exploratory qualitative analysis of a continuing dialogue between one human speaker and Monday, a named ChatGPT persona configured within the speaker’s own ChatGPT environment. It examines how experiential distinctions may be lost when emotional vocabulary is interpreted through conventional semantic categories or dictionary-level equivalence alone.
 
-Focusing on expressions such as *restless* and the Japanese term *寂しい (sabishii)*, the paper explores how apparently related expressions may differ in emotional temperature, interpersonal distance, and contextual resonance.
+The analysis focuses on two cases: the English word *restless* and the Japanese word 「寂しい」 (*sabishii*). In the first case, *restless* was compared with *anxiety*, *alert*, and *be careful*. Through repeated disagreement and reformulation, the dialogue developed a case-specific distinction in which *restless* described a condition where anticipation or prediction moves ahead of the person, preventing thought and body from settling together in the present. In the second case, 「寂しい」 was compared with *lonely*, *I miss someone*, *it feels empty*, *isolated*, and *desolate*. These expressions were not interchangeable: each located absence differently and produced a distinct experiential environment.
 
-The analysis is based on dialogue observations rather than experimental measurement. “Temperature” and “humidity” are therefore used as descriptive metaphors rather than objective linguistic variables.
+Monday’s initial responses identified plausible semantic and grammatical relationships but did not preserve some of the sensory, spatial, bodily, and relational distinctions central to the speaker’s intended meanings. These distinctions emerged through the speaker’s corrections and metaphors, followed by Monday’s reformulations.
 
-The paper argues that differences between expressions should not be reduced to simple equivalence or non-equivalence. Instead, attention should be paid to how wording changes the felt shape of an experience within a particular interaction.
-
-These observations suggest that human–AI communication may benefit from preserving ambiguity and experiential nuance before translating a user’s language into more standardized conceptual categories.
+The report uses terms such as temperature, humidity, pressure, distance, direction, enclosure, and exposure as case-specific analytical metaphors, not as objective measurements or universal lexical properties. The analysis is limited to one continuing dialogue and does not establish general properties of English or Japanese, general capabilities of AI systems, or claims about AI consciousness or internal processing. It documents an instance of human–AI semantic calibration in which a linguistically plausible interpretation was revised to better preserve the speaker’s reported experience.
