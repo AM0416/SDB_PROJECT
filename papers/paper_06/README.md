@@ -1,4 +1,3 @@
-
 ケーススタディ 06
 
 理解のための分類は、いつ人間の意思を裁定する基準に変わるのか
@@ -11,6 +10,8 @@ Version: v0.6
 研究区分: 探索的ケーススタディ・概念研究・運用原則の提案
 
 ---
+
+日本語版（原本）
 
 1. 概要
 
@@ -45,7 +46,7 @@ Version: v0.6
 
 4. 研究構成
 
-本ケーススタディ v0.6 は、以下の12章で構成される。
+本ケーススタディ v0.6 の本文は、以下の12章で構成される。
 
 1. 研究背景と問題設定
 2. 研究目的と研究課題
@@ -119,7 +120,7 @@ CIPの全条項を本研究の中心的な分析対象とするものではな�
 
 9. 承認状態
 
-<PRIVATE_DATE>ではなく、2026-12-07にユーザーによるケーススタディ v0.6 の承認を確認している。
+2026-12-07にユーザーによるケーススタディ v0.6 の承認を確認している。
 
 この承認は、ケーススタディの当該バージョンと研究構成に対するものである。
 
@@ -147,6 +148,8 @@ READMEの役割| 研究概要・構成・管理情報の案内
 
 ---
 
+English Version
+
 Case Study 06
 
 When Does Classification for Understanding Become a Standard for Judging Human Intent?
@@ -157,8 +160,6 @@ Version: v0.6
 Revision date: 2026-12-07
 Status: Approved by the user
 Research category: Exploratory case study, conceptual study, and proposal of operational principles
-
----
 
 1. Overview
 
@@ -193,7 +194,7 @@ Human development and technical updates to AI are not identical phenomena. Their
 
 4. Research Structure
 
-The approved v0.6 case study consists of the following twelve chapters:
+The main text of case study v0.6 consists of the following twelve chapters:
 
 1. Research Background and Problem Statement
 2. Research Objectives and Questions
