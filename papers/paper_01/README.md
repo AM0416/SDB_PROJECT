@@ -108,7 +108,7 @@ It does not claim that complete understanding was achieved. The process is descr
 | Field | Information |
 |---|---|
 | Document ID | SDB-PAPER-001 |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Document status | Release candidate |
 | Study type | Exploratory qualitative single-dialogue case analysis |
 | Intended use | Initial public announcement for SDB_PROJECT |
