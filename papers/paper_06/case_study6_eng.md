@@ -1,4 +1,4 @@
-Case Study v0.6
+Case Study 06
 
 When Does Classification for Understanding Become a Standard for Judging Human Intent?
 
