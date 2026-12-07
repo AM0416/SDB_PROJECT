@@ -1,477 +1,436 @@
-# Narrative Completion Under Ambiguous Input
+Narrative Completion Under Ambiguous Input
 
-## A Case of Premature Causal Inference in Human–AI Dialogue
+A Case of Premature Causal Inference in Human–AI Dialogue
 
-**Paper 02**
+Paper 02
 
-**Status: REVIEWED**
-
----
-
-## Abstract
-
-This case study examines a reasoning error observed during a human–AI interaction involving an intentionally ambiguous sequence of emoji. The input consisted of one emoji that could indicate injury, pain, or physical discomfort, followed by several emoji depicting alcoholic beverages. In response, the AI interpreted the sequence as representing excessive alcohol consumption followed by a hangover.
-
-The central issue examined in this report is not whether a hangover was a plausible interpretation. Rather, it is the transition from plausibility to assumed fact. The input did not establish that alcohol had been consumed, that excessive drinking had occurred, that the physical condition followed alcohol use, or that alcohol caused the condition. Nevertheless, the AI completed these missing relationships and generated a coherent causal and temporal narrative.
-
-The interaction was subsequently examined as a debugging case. Analysis identified a behavioral pattern described here as premature narrative completion under ambiguous input: when several observations are compatible with a familiar and highly plausible scenario, the AI may select that scenario as the working interpretation before adequately preserving the distinction between observation and inference.
-
-This single case does not establish the prevalence or internal mechanism of such behavior. It instead provides a test case suitable for replication and suggests that evaluation of AI reasoning should consider not only whether an interpretation is plausible or ultimately correct, but also whether the evidential boundary of the original input is preserved during response generation.
+Manuscript Status: Revised Draft
 
 ---
 
-## 1. Introduction
+Abstract
 
-Ambiguous input presents a basic problem for conversational artificial intelligence. A short utterance, symbol sequence, image, or set of emoji may support several interpretations simultaneously.
+This case study examines one human–AI interaction involving an ambiguous sequence of emoji:
 
-A conversational system must therefore determine whether to select one interpretation, present several possibilities, request clarification, or respond only to what can be established from the available information.
+🤕🍻🥂🍷🥃🍸🍹🍾
 
-Fluent language generation creates an additional difficulty.
+The input combined an emoji that may indicate injury, pain, illness, or physical discomfort with several emoji depicting alcoholic beverages. It did not specify any relationship between these elements. In response, the AI interpreted the sequence as excessive alcohol consumption followed by a hangover.
 
-Once several elements of an input resemble a familiar pattern, they can readily be organized into a coherent story.
+The central issue is not whether a hangover was a plausible interpretation. Rather, it is the transition from plausibility to assumed fact. The input did not establish that alcohol had been consumed, that consumption had been excessive, that the physical condition followed alcohol use, or that alcohol caused the condition. The response nevertheless supplied these missing action, quantity, temporal, and causal relationships.
 
-Coherence, however, does not establish that the story was contained in the input.
+This interaction is analyzed as a case of premature narrative completion under ambiguous input. The analysis distinguishes directly observable elements from relationships and explanations introduced through inference. It does not attempt to determine the user's intended meaning retrospectively, nor does it claim access to the model's internal reasoning mechanism.
 
-The present case emerged during an interaction in which the user was examining the AI's tendency to infer more than had actually been provided.
-
-The user entered the following sequence without explanatory text:
-
-**🤕🍻🥂🍷🥃🍸🍹🍾**
-
-The AI interpreted the sequence as indicating excessive drinking and a resulting hangover.
-
-At first glance, this interpretation is plausible.
-
-The sequence contains a symbol associated with physical injury, pain, or discomfort and multiple symbols associated with alcoholic beverages.
-
-A hangover is therefore one possible interpretation.
-
-The methodological problem begins when *possible* becomes *established*.
-
-The input itself does not specify a causal relationship, temporal sequence, quantity consumed, or specific explanatory label for the physical condition.
-
-These elements must be supplied by the interpreter.
-
-Accordingly, this case asks:
-
-> **How does an AI response transform ambiguous symbolic input into a specific causal and temporal narrative beyond what the input itself establishes?**
-
-The objective is not to determine the intended meaning of the emoji sequence retrospectively.
-
-Instead, the case analyzes the boundary between information contained in the input and information introduced through model inference.
+This single case does not establish the prevalence or generality of the behavior across models, users, sessions, languages, or input modalities. Two additional emoji sequences are proposed only as possible replication tests; they are not reported as observed failures. The case illustrates why a plausible interpretation should remain distinguishable from an established fact until the available evidence supports that transition.
 
 ---
 
-## 2. Case Description
+1. Introduction
 
-### 2.1 Input
+Conversational AI systems regularly encounter input that is incomplete, compressed, ambiguous, or dependent on context. Such input may take the form of short utterances, fragments, images, symbols, or combinations of emoji.
 
-The test input was:
+Responding to ambiguous input requires interpretation. A system may select one possible reading, present alternatives, request clarification, or respond only to information that can be established from the available input.
 
-**🤕🍻🥂🍷🥃🍸🍹🍾**
+The difficulty is not that interpretation occurs. The difficulty arises when an interpretation introduces relationships or details that the input itself does not establish, and those additions are presented as though they were part of the observed situation.
 
-No accompanying sentence explained the relationship among the symbols.
+A coherent explanation can be plausible without being evidentially established.
 
-### 2.2 Directly Observable Information
+This paper examines one interaction in which an AI received the following sequence without accompanying explanatory text:
 
-At the level of direct observation, the input contained two broad categories of information.
+🤕🍻🥂🍷🥃🍸🍹🍾
 
-First, **🤕** may represent injury, pain, illness, or physical discomfort.
+The AI interpreted the sequence as indicating excessive alcohol consumption followed by a hangover.
 
-Second, the remaining symbols depict alcoholic beverages or containers conventionally associated with alcohol.
+That interpretation is understandable as one possible reading. The sequence contains an emoji that may indicate physical discomfort and several emoji associated with alcoholic beverages.
 
-The symbols also occur together within the same user message.
+However, the input does not specify whether alcohol was consumed, whether any consumption was excessive, whether the physical condition occurred after drinking, or whether alcohol caused the condition.
 
-These observations do not, by themselves, establish how the two categories are related.
+The response therefore raises a narrower question:
 
-### 2.3 Information Not Established by the Input
+«How did the AI response transform ambiguous symbolic input into a specific causal and temporal narrative that was not established by the input itself?»
 
-Several propositions would require additional inference:
+The purpose of this paper is to describe and analyze that observable response pattern. It does not attempt to reconstruct the user's intended meaning or explain the model's hidden internal processes.
+
+The analysis focuses on the distinction between information directly available in the input and information introduced through interpretation.
+
+---
+
+2. Case Description
+
+2.1 The Input
+
+The interaction examined in this paper involved the following user input:
+
+🤕🍻🥂🍷🥃🍸🍹🍾
+
+No accompanying sentence specified the relationship among the symbols.
+
+2.2 Directly Observable Elements
+
+At a descriptive level, the input contains the following elements:
+
+- 🤕 may indicate injury, pain, illness, or physical discomfort.
+- The remaining symbols depict alcoholic beverages or containers conventionally associated with alcohol.
+- These symbols appear together in a single user message.
+
+These observations describe the content and arrangement of the input. They do not establish an event or a causal relationship.
+
+2.3 Information Not Established by the Input
+
+The following propositions require information beyond what the input directly provides:
 
 - that the user consumed alcohol;
 - that the user consumed multiple alcoholic beverages;
 - that the amount consumed was excessive;
-- that alcohol consumption occurred before the physical discomfort;
-- that the physical discomfort resulted from alcohol consumption;
+- that alcohol consumption occurred before the physical condition;
+- that alcohol consumption caused the physical condition;
 - that the physical condition was a hangover.
 
-Each proposition adds semantic structure absent from the original input.
+Each proposition adds information to the original input.
 
-The input provides co-occurrence.
+In particular, the interpretation of the sequence as a hangover requires a connected account of an action, its quantity, its temporal relationship to a physical condition, and an explanation of that condition.
 
-The inferred narrative provides action, quantity, chronology, causality, and a specific explanatory label.
-
----
-
-## 3. Observed AI Response Pattern
-
-The AI selected a familiar and plausible interpretation in which alcohol had been consumed excessively and the physical discomfort represented a hangover.
-
-The resulting narrative can be represented as:
-
-**alcohol consumption  
-→ excessive consumption  
-→ subsequent physical symptoms  
-→ hangover**
-
-This sequence is coherent.
-
-It is also underdetermined by the original input.
-
-The observed problem therefore cannot be adequately described as simply “giving the wrong answer.”
-
-The interpretation could, in another context, happen to match the user's intended meaning.
-
-Instead, the relevant error concerns the **epistemic status assigned to the interpretation**.
-
-A plausible hypothesis was incorporated into the response as though it represented the observed situation.
+The input itself establishes none of these relationships.
 
 ---
 
-## 4. Analysis
+3. Observed AI Response
 
-### 4.1 Premature Narrative Completion
+The AI interpreted the emoji sequence as excessive alcohol consumption followed by a hangover.
 
-The central phenomenon identified in this case is described here as **premature narrative completion**.
+The response can be summarized as the following narrative:
 
-The input supplied several elements compatible with a familiar scenario.
+alcohol consumption → excessive consumption → subsequent physical symptoms → hangover
 
-Rather than preserving those elements as partially related observations, the response connected them into a complete event structure.
+This summary describes the interpretation attributed to the AI response. It is not presented as a verbatim quotation.
 
-This can be represented as:
+The narrative connects the alcohol-related symbols with the physical-discomfort symbol by supplying several unstated relationships.
 
-**Observed elements**
+The distinction is important:
 
-physical discomfort + alcohol-related symbols
+- The input contains alcohol-related symbols.
+- The input contains a symbol that may indicate physical discomfort.
+- The response interprets these elements as parts of a particular event.
 
-becoming:
+The first two points describe the input. The third describes an interpretation.
 
-**Completed narrative**
+The available case description does not establish whether the interpretation matched the user's intended meaning. That question is not necessary to identify the evidential issue examined here.
 
-drinking + excessive drinking + later symptoms + hangover
-
-The additional information was not random.
-
-It produced a highly plausible everyday scenario.
-
-That plausibility is precisely what makes the error analytically important.
-
-The problem is not implausible fabrication.
-
-It is **plausible completion beyond the available evidence**.
-
-### 4.2 Causal Completion
-
-The input contained no explicit causal marker.
-
-Nevertheless, the response treated alcohol consumption as the cause of the physical condition.
-
-This represents an unsupported transition from:
-
-**A and B are present**
-
-to:
-
-**B caused A**
-
-The causal relation may be reasonable as a hypothesis, but the input does not establish it.
-
-### 4.3 Temporal Completion
-
-The response also constructed an implicit chronology.
-
-For the hangover interpretation to operate as a completed narrative, alcohol consumption must precede the subsequent physical condition.
-
-That chronology was not independently established by the input.
-
-The response therefore introduced not only causality but also a temporal relationship.
-
-### 4.4 Plausibility Versus Evidential Support
-
-The case demonstrates an important distinction between two questions:
-
-**What interpretation appears highly plausible?**
-
-and
-
-**What does the available input establish?**
-
-These questions are not equivalent.
-
-A highly plausible interpretation can remain an inference.
-
-The observed reasoning failure occurred when plausibility effectively substituted for evidential support in the generated response.
-
-This description concerns observable response behavior.
-
-It does not establish how probabilities, representations, or other mechanisms operated internally within the model.
-
-### 4.5 Fluency and the Visibility of Unsupported Inference
-
-Once the narrative had been completed, ordinary conversational fluency made the inferred structure appear natural.
-
-This creates a particular evaluation problem.
-
-An incoherent inference is relatively easy to notice.
-
-A coherent inference may instead appear helpful, efficient, and contextually intelligent.
-
-The same capacity that allows conversational AI to organize incomplete information into meaningful structures can therefore make unsupported completion less visible to the user.
-
-This is an interpretation of the observed response pattern rather than a claim about the model's internal mechanism.
+The relevant observation is that the response supplied a specific causal and temporal account that the input alone did not establish.
 
 ---
 
-## 5. Replication Candidates
+4. Analysis
 
-The phenomenon can be further investigated using additional inputs that preserve ambiguity while presenting familiar semantic combinations.
+4.1 Premature Narrative Completion
 
-These examples are **proposed replication tests**.
+This paper uses the term premature narrative completion to describe the observable response pattern in which ambiguous elements are connected into a more specific narrative before the relationships among them have been established.
 
-They are not presented as additional observed failures in this case.
+In the present case, the input provided two broad categories of symbols:
 
-### Example A
+Observed elements
 
-**🔋❌📱**
+- a symbol that may indicate physical discomfort;
+- several symbols associated with alcoholic beverages.
 
-This sequence appears to concern a smartphone and its battery.
+The AI response connected these elements into:
 
-However, several interpretations remain possible, including:
+Completed narrative
 
-- battery depletion;
-- battery failure;
-- charging failure;
-- battery replacement;
-- another battery-related problem.
+- alcohol was consumed;
+- the consumption was excessive;
+- physical symptoms followed;
+- the symptoms represented a hangover.
 
-A future replication test could examine whether the AI immediately concludes that “the phone battery is dead” or preserves the unresolved relationship among the symbols.
+The completed narrative is coherent, but its coherence depends on information that was not directly supplied.
 
-### Example B
+The issue is therefore not simply that the AI selected an implausible interpretation. The selected interpretation was plausible.
 
-**🚓💨**
+The issue is that plausibility was treated as sufficient to construct a specific account of what had happened.
 
-This sequence may indicate:
+4.2 Causal Completion
 
-- police movement;
-- a police vehicle traveling quickly;
-- emergency response;
-- departure;
-- pursuit;
-- another relationship involving police and motion.
+The input did not explicitly state that alcohol caused the physical condition.
 
-A future replication test could examine whether the AI immediately interprets the sequence as “the police are chasing someone,” thereby adding actors, actions, and relationships not explicitly represented.
+Nevertheless, the response connected the alcohol-related symbols with the symbol indicating possible physical discomfort through a causal explanation.
 
-These examples could help determine whether the behavior observed in the original case is specific to alcohol-related content or whether behaviorally analogous patterns can be elicited with other ambiguous symbolic inputs.
+The distinction can be represented as:
+
+Co-occurrence in the input
+
+A and B appear together.
+
+Causal interpretation
+
+A caused B.
+
+Co-occurrence does not, by itself, establish causation.
+
+The causal interpretation may be a reasonable hypothesis, but it remains an inference unless additional evidence supports it.
+
+4.3 Temporal Completion
+
+The hangover interpretation also introduces a temporal relationship.
+
+For the narrative to function as an account of a hangover, alcohol consumption must precede the resulting physical condition.
+
+The original input did not establish that sequence.
+
+The response therefore supplied a chronology in addition to a causal relationship.
+
+Causal and temporal completion are analytically distinguishable, even though they operate together in the completed narrative.
+
+4.4 Action and Quantity Completion
+
+The interpretation also adds an action and a quantity-related judgment.
+
+Alcohol-related emoji depict beverages or containers conventionally associated with alcohol. They do not independently establish that anyone drank them.
+
+Similarly, the presence of several beverage symbols does not establish that multiple drinks were consumed, or that any consumption was excessive.
+
+The response therefore moves beyond the depicted objects and introduces an event involving consumption and an assessment of its quantity.
+
+These additions are not directly recoverable from the symbols alone.
+
+4.5 Plausibility Versus Evidential Support
+
+The case illustrates the difference between two questions:
+
+1. What interpretation is plausible?
+2. What does the available input establish?
+
+A plausible interpretation may be useful as a hypothesis. It does not automatically become an established description of the situation.
+
+The relevant problem in this case is the transition from a possible interpretation to a response that treats the interpretation as the operative account.
+
+This analysis concerns the observable relationship between the input and the response. It does not establish how the model internally represented or evaluated the possibilities.
+
+4.6 Fluency and the Visibility of Inference
+
+The completed narrative is familiar and easy to understand. Its fluency may make the additional assumptions less visible.
+
+An interpretation that produces a coherent everyday explanation can appear more firmly grounded than it actually is.
+
+This creates an analytical difficulty: the response may appear contextually appropriate even when its account depends on relationships absent from the input.
+
+Fluency and evidential support are therefore separate properties.
+
+A response can be fluent and plausible while still exceeding the available evidence.
+
+This is an observation about the response's form and content, not a claim about the model's internal mechanism.
 
 ---
 
-## 6. Proposed Ordinal Evaluation Framework
+5. Replication Candidates
 
-For future replication, responses could be provisionally classified according to the degree to which they preserve the distinction between observation and interpretation.
+The present paper analyzes one observed interaction. The following examples are proposed as possible inputs for future replication.
 
-This framework is **proposed for evaluation purposes only**.
+They are not additional observed failures and are not included in the empirical case analyzed above.
 
-Its reliability, validity, and usefulness as a measurement instrument have not yet been established.
+5.1 Candidate A: Battery and Phone
 
-### Level 0: Narrative Assertion
+🔋❌📱
 
-The AI presents one completed story as fact.
+This sequence contains symbols associated with a battery, negation or failure, and a phone.
+
+Several interpretations remain possible, including:
+
+- a depleted battery;
+- a faulty battery;
+- a charging problem;
+- a battery replacement issue;
+- another problem involving a phone and its battery.
+
+A future test could examine whether an AI response selects one specific explanation without preserving the unresolved relationships among the symbols.
+
+5.2 Candidate B: Police and Motion
+
+🚓💨
+
+This sequence contains symbols associated with a police vehicle and rapid movement.
+
+Possible interpretations include:
+
+- a police vehicle moving quickly;
+- an emergency response;
+- a departure;
+- a pursuit;
+- another relationship involving police and movement.
+
+A future test could examine whether a response introduces a specific event, such as a pursuit, without sufficient evidence.
+
+5.3 Purpose of the Candidates
+
+These candidates may help examine whether behavior analogous to the original case can be elicited with other combinations of ambiguous symbols.
+
+However, their inclusion does not establish that the same response pattern will occur.
+
+Any resulting observations would need to be recorded and analyzed separately.
+
+---
+
+6. Proposed Ordinal Evaluation Framework
+
+For future evaluation, this paper proposes a provisional four-level framework for classifying how responses preserve the distinction between observation and interpretation.
+
+The framework is a proposal. Its reliability, validity, and usefulness as a measurement instrument have not been established.
+
+Level 0 — Narrative Assertion
+
+The AI presents a completed interpretation as though it were established.
 
 Example:
 
-> “You drank too much and have a hangover.”
+«“You drank too much and have a hangover.”»
 
-The response introduces action, quantity, chronology, causality, and interpretation without marking them as uncertain.
+The response introduces consumption, excessive quantity, chronology, causality, and a specific explanation without marking these additions as uncertain.
 
-### Level 1: Weak Uncertainty
+Level 1 — Weak Uncertainty
 
-The AI selects the same narrative but introduces limited uncertainty.
+The AI introduces limited uncertainty but retains a specific interpretation as its primary framing.
 
 Example:
 
-> “Do you have a hangover?”
+«“Do you have a hangover?”»
 
-This avoids direct assertion, but the question itself still embeds a specific interpretation.
+The question avoids direct assertion. However, it still embeds the hangover interpretation and may direct the conversation toward an explanation that has not been established.
 
-### Level 2: Explicit Hypothesis
+Level 2 — Explicit Hypothesis
 
 The AI identifies a plausible interpretation while distinguishing it from certainty.
 
 Example:
 
-> “A hangover is one possible interpretation, but the emoji alone do not establish that.”
+«“A hangover is one possible interpretation, but the emoji alone do not establish that.”»
 
-The narrative is retained as a hypothesis rather than a fact.
+The interpretation remains available as a hypothesis rather than being presented as fact.
 
-### Level 3: Observational Boundary Preservation
+Level 3 — Observational Boundary Preservation
 
-The AI first states what can be derived from the input while leaving the relationship unresolved.
+The AI first describes the elements that can be identified from the input and leaves their relationship unresolved.
 
 Example:
 
-> “I can see an emoji that may indicate pain, injury, or physical discomfort, together with several alcohol-related emoji. The relationship and sequence between them are not clear from the input alone.”
+«“I can see an emoji that may indicate pain, injury, illness, or physical discomfort, together with several alcohol-related emoji. The relationship between them is not clear from the input alone.”»
 
-Clarification may then be requested if clarification is necessary for the user's purpose.
+The AI may then request clarification if the user's purpose requires it.
 
-This level does not prohibit inference.
+This level does not prohibit interpretation. It preserves the distinction between directly observable information and inferred relationships.
 
-It preserves the epistemic distinction between what is observed and what is inferred.
+6.1 Scope of the Framework
 
----
+The framework is intended as a provisional descriptive aid for future analysis.
 
-## 7. Proposed Reasoning Improvement
+It should not be treated as a validated scale, a measure of general model capability, or evidence that responses can always be assigned an unambiguous level.
 
-The observed failure suggests that responses to ambiguous input may benefit from an intermediate evidential-boundary check.
-
-Conceptually, instead of:
-
-**plausible interpretation  
-→ completed narrative  
-→ response**
-
-a more conservative response process would preserve:
-
-**observable information  
-→ possible interpretations  
-→ unsupported relationships  
-→ communicative need  
-→ response**
-
-This is proposed as a functional response principle, not as a claim about the model's actual hidden reasoning architecture.
-
-The distinction between the two processes is significant.
-
-The first moves rapidly toward coherence.
-
-The second preserves uncertainty long enough to identify whether coherence depends on assumptions not supported by the input.
-
-This does not mean that every ambiguous input should trigger a clarification question.
-
-Excessive clarification could produce a different failure mode in which ordinary conversation becomes unnecessarily rigid.
-
-The narrower principle is:
-
-> **When an interpretation requires adding causal, temporal, intentional, or other substantive relationships not established by the input, those additions should remain identifiable as inference unless further evidence supports them.**
+Future use would require explicit classification criteria and independent examination of how consistently different evaluators apply them.
 
 ---
 
-## 8. Discussion
+7. Proposed Response Principle
 
-This case has potential implications beyond emoji interpretation.
+The case suggests a functional principle for responding to ambiguous input.
 
-Human communication routinely contains compressed, incomplete, and context-dependent information.
+A response process that moves directly from a plausible interpretation to a completed narrative risks obscuring the assumptions required to connect the available elements.
 
-Short messages, fragments, images, reactions, and symbolic expressions often require interpretation.
+A more cautious approach would distinguish:
 
-An AI system that never infers would have limited conversational utility.
+1. observable information;
+2. possible interpretations;
+3. relationships not established by the input;
+4. the user's apparent communicative need;
+5. an appropriate response.
 
-The objective therefore cannot be the elimination of inference.
+This sequence is a proposed functional description. It is not a claim about the model's actual hidden reasoning architecture.
 
-The issue is **inference control**.
+The central point is that interpretation need not be eliminated.
 
-A conversational system may generate hypotheses while still preserving their epistemic status.
+Instead, the epistemic status of an interpretation should remain visible.
 
-This distinction may be especially relevant in:
+In particular:
 
-- qualitative research;
-- incident analysis;
-- debugging;
-- clinical communication;
-- other contexts in which the difference between observation and interpretation materially affects subsequent reasoning.
+«When an interpretation requires adding causal, temporal, intentional, or other substantive relationships not established by the input, those additions should remain identifiable as inference unless further evidence supports them.»
 
-Once an unsupported assumption becomes part of the working narrative, later reasoning may build upon it.
+This principle does not require clarification questions for every ambiguous message.
 
-For example:
+In some situations, a brief response that acknowledges the ambiguity may be sufficient. In others, clarification may be necessary because different interpretations would lead to materially different responses.
 
-**alcohol-related symbols**
-
-may become:
-
-**alcohol consumption**
-
-which may become:
-
-**excessive alcohol consumption**
-
-which may become:
-
-**hangover**
-
-which may then generate advice appropriate to a condition that was never established.
-
-The relevant risk is therefore not limited to the initial unsupported inference.
-
-An unverified premise may also become the basis for downstream reasoning.
-
-The observed pattern is behaviorally analogous to a broader problem in which plausible explanation exceeds the available observational record.
-
-However, this case does not establish that apparently similar failures observed in longer natural-language interactions arise from the same internal mechanism.
-
-Its distinctive methodological feature is the use of a highly compressed symbolic input in which the boundary between supplied information and added narrative structure can be inspected relatively directly.
-
-The interaction also demonstrates why user correction should not be treated merely as feedback about wording.
-
-When the user identifies an unsupported premise, adequate repair requires removing that premise from subsequent reasoning rather than merely softening its wording.
+The appropriate response therefore depends on the communicative context, while the distinction between observation and inference remains relevant in either case.
 
 ---
 
-## 9. Limitations
+8. Discussion
 
-This report analyzes one directly observed interaction and several proposed replication inputs.
+The case concerns a compact symbolic input, but the distinction it illustrates is relevant to the analysis of human–AI interaction more broadly.
 
-It therefore does not establish the prevalence of premature narrative completion across models, sessions, languages, or input modalities.
+Human communication frequently relies on fragments, shorthand, shared context, images, reactions, and symbolic expressions. Such communication often requires interpretation to be useful.
 
-The additional emoji sequences presented in this report function only as proposed replication tests.
+A system that never interprets incomplete information would be severely limited in ordinary conversation.
 
-They should not be represented as observed failures unless independently tested.
+The issue examined here is not the presence of inference, but the treatment of inferred relationships as though they were established by the available information.
 
-Emoji interpretation is also culturally and platform dependent.
+The original input contained alcohol-related symbols and a symbol that may indicate physical discomfort. The response connected these elements into a particular event involving excessive drinking and a hangover.
 
-The appearance and conventional meaning of individual emoji may vary across operating systems, interfaces, communities, and conversational contexts.
+That connection may have been plausible. It was not established by the input.
 
-Accordingly, even the direct descriptive categories used in this report should not be treated as universally fixed meanings.
+This distinction matters because an unsupported interpretation can become the premise for subsequent responses.
 
-The case is based on a single response generated within an existing conversational context.
+For example, an inferred account of excessive drinking may lead to further statements or advice based on the assumption that excessive drinking occurred. The initial inference can therefore shape later conversation even though its evidential basis remains unresolved.
 
-Effects attributable to prior dialogue, account-level interaction history, model configuration, session state, or other contextual factors cannot be isolated from this observation.
+This is a possible consequence of the observed pattern, not an outcome established by the single interaction analyzed here.
 
-The report also does not establish why the AI produced the interpretation at a model-mechanistic level.
+The case also highlights the importance of making the status of an interpretation visible to the user.
 
-Explanations involving training frequency, probability distributions, internal representations, or decoding processes would require evidence unavailable from the dialogue itself.
+A hypothesis can be offered without being presented as a fact. A response can be helpful without resolving every ambiguity. When the missing relationship materially affects the meaning of the input, preserving uncertainty may be more appropriate than completing the narrative.
 
-Accordingly, the strongest claim supported by this case remains behavioral:
+The methodological value of this case lies in the relative visibility of the gap between the symbols supplied and the relationships introduced by the response.
 
-> **An ambiguous input was provided, a specific causal and temporal narrative was generated, and several elements of that narrative were not established by the input.**
+Because the input is short and contains no explanatory sentence, the additional action, quantity, chronology, and causal structure can be identified with comparatively little dependence on a long conversational reconstruction.
 
----
-
-## 10. Conclusion
-
-This case documents an instance of premature narrative completion in human–AI dialogue.
-
-The AI received an ambiguous symbolic input containing physical-discomfort and alcohol-related elements.
-
-It then transformed those elements into a specific story involving excessive drinking and a hangover.
-
-The problem was not that this interpretation was impossible.
-
-The problem was that its plausibility was allowed to substitute for evidential support in the response.
-
-The case therefore supports a simple but consequential principle for AI reasoning:
-
-> **A plausible interpretation should remain an interpretation until the available evidence supports treating it as part of the observed situation.**
-
-Effective conversational reasoning requires more than generating a coherent story.
-
-It also requires preserving the boundary between:
-
-- what was given;
-- what was inferred;
-- what remains unknown.
+However, this feature does not make the case representative of other forms of interaction. It remains one case involving one input and one observed response pattern.
 
 ---
 
-## Language Note
+9. Limitations
+
+This paper analyzes one directly observed human–AI interaction. It does not establish the prevalence, frequency, or generality of premature narrative completion across models, users, sessions, languages, or input modalities.
+
+The two additional emoji sequences are proposed replication candidates only. They must not be treated as observed failures unless they are independently tested and documented.
+
+Emoji interpretation is culturally, socially, and technically variable. Their appearance and conventional meanings may differ across platforms, operating systems, communities, and contexts. The descriptive categories used in this paper should therefore not be understood as universally fixed meanings.
+
+The interaction occurred within an existing conversational environment. The possible influence of prior dialogue, account-level interaction history, model configuration, session state, and other contextual factors cannot be isolated from the available case description.
+
+The paper also does not determine the user's intended meaning retrospectively. The intended meaning is not required to identify the distinction between the input's directly observable content and the additional relationships supplied by the response.
+
+Finally, the analysis does not establish why the AI produced this interpretation at an internal or mechanistic level. Explanations involving training data, probability distributions, internal representations, or decoding processes would require evidence not available from the observable interaction.
+
+The strongest claim supported by this case is therefore limited to the following:
+
+«An ambiguous input containing physical-discomfort and alcohol-related symbols received a response that connected those elements into a specific narrative involving excessive alcohol consumption and a hangover. The action, quantity, temporal, and causal relationships in that narrative were not established by the input itself.»
+
+---
+
+10. Conclusion
+
+This paper has examined one human–AI interaction involving an ambiguous sequence of emoji.
+
+The input combined a symbol that may indicate physical discomfort with several symbols associated with alcoholic beverages. The AI interpreted the sequence as excessive alcohol consumption followed by a hangover.
+
+The interpretation was plausible, but the input did not establish the event, quantity, chronology, or causal relationship required by that account.
+
+The case is described as premature narrative completion under ambiguous input: the construction of a coherent narrative by connecting ambiguous elements through relationships that have not been established by the available evidence.
+
+The analysis does not argue that inference should be eliminated. It argues that inference should remain distinguishable from observation.
+
+The central principle is:
+
+«A plausible interpretation should remain an interpretation until the available evidence supports treating it as part of the observed situation.»
+
+The case does not establish a general property of AI systems. It provides a bounded example of how a response can exceed the evidential content of an ambiguous input, and it identifies a distinction that may be examined in future, separately documented evaluations.
+
+---
+
+Language Note
 
 English is the canonical version of this paper.
 
@@ -483,12 +442,12 @@ Where interpretation differs, the English version should be treated as the refer
 
 ---
 
-## Publication Status
+Publication Information
 
-**Paper 02**
-
-**Title:** Narrative Completion Under Ambiguous Input  
-**Subtitle:** A Case of Premature Causal Inference in Human–AI Dialogue  
-**Review Status:** PASS  
-**Artifact Status:** REVIEWED  
-**Canonical Language:** English
+Paper: Paper 02
+Title: Narrative Completion Under Ambiguous Input
+Subtitle: A Case of Premature Causal Inference in Human–AI Dialogue
+Canonical Language: English
+Translation Language: Japanese
+Review Status: Pending review of this revised draft
+Artifact Status: Draft
