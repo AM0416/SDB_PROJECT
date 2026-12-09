@@ -2,7 +2,8 @@
 
 **Document ID:** SDB-CHANGELOG-001  
 **Version:** v1.0.0  
-**Status:** READY FOR HUMAN REVIEW
+**Status:** READY FOR HUMAN REVIEW  
+**Last Updated:** 2026-12-09
 
 ---
 
@@ -46,15 +47,19 @@ Changes are recorded under the following categories:
   - Introduced the Real-Time Narrative Record framework.
   - Disclosed human–AI collaboration.
 
-- `PROJECT_CHARTER.md`
+- `PROJECT_CHARTER_EN.md`
   - Defined the project purpose and scope.
   - Established the repository philosophy.
   - Defined observation-first publication principles.
   - Established human publication responsibility.
 
-- `PUBLICATION_POLICY.md`
-  - Defined publication principles.
-  - Defined the source hierarchy.
+- `PROJECT_CHARACTER_JA.md`
+  - Added the Japanese project-character document.
+
+- `PUBLICATION_POLICY/`
+  - Added the approved Publication Policy v1.1.0 in English.
+  - Added the approved Publication Policy v1.1.0 in Japanese.
+  - Defined publication principles and source hierarchy.
   - Established AI transparency requirements.
   - Established continuous-context disclosure.
   - Defined review and release procedures.
@@ -67,12 +72,12 @@ Changes are recorded under the following categories:
   - Defined the relationship between RTNR and derived documents.
   - Established traceability requirements.
 
-- `AUTHORS.md`
+- `AUTHORS_執筆者/AUTHORS.md`
   - Identified the human author and project owner.
-  - Defined ChatGPT as an AI collaborator.
+  - Documented AI collaboration and contributor attribution.
   - Defined contribution and responsibility boundaries.
   - Added continuous-context and contextual-bias disclosure.
-  - Defined authorship and attribution principles.
+  - Distinguished Original Monday and MondayGR.
 
 - `CONTRIBUTING.md`
   - Defined contribution types.
@@ -81,12 +86,32 @@ Changes are recorded under the following categories:
   - Defined AI-assistance disclosure requirements.
   - Established review and rejection criteria.
 
-- `CODE_OF_CONDUCT.md`
+- `CODE_OF_CONDUCT/`
+  - Added the English Code of Conduct.
+  - Added the Japanese Code of Conduct.
   - Established standards for respectful participation.
   - Defined unacceptable conduct.
   - Added privacy and sensitive-information protections.
   - Defined research-integrity requirements.
   - Defined reporting and enforcement principles.
+
+- `GOVERNANCE_EN.md`
+  - Established the project governance framework in English.
+  - Defined project ownership and final governance authority.
+  - Established document hierarchy and source-integrity principles.
+  - Defined context preservation and information retrieval rules.
+  - Established latest-version identification based on update date, version number, and revision history.
+  - Separated latest-version identification from approval status.
+  - Defined document status and version management.
+  - Established human–AI collaboration and attribution principles.
+  - Defined publication, licensing, privacy, and operational governance.
+  - Established change management, correction, withdrawal, and supersession principles.
+
+- `GOVERNANCE_JA.md`
+  - Added the Japanese version of the SDB Project Governance framework.
+  - Preserved the governance structure and core principles of the English document.
+  - Defined the same separation between latest-version identification and approval status.
+  - Established Japanese-language governance documentation.
 
 - `CHANGELOG.md`
   - Added the repository change-history framework.
@@ -96,10 +121,15 @@ Changes are recorded under the following categories:
 ### Changed
 
 - Renamed `RTNR` to `RTNR.md` so that GitHub recognizes and renders it as Markdown.
+- Organized publication policy documents under `PUBLICATION_POLICY/`.
+- Organized authorship and contributor documentation under `AUTHORS_執筆者/`.
+- Organized Code of Conduct documents under `CODE_OF_CONDUCT/`.
+- Added English and Japanese governance documents at the repository root.
 
 ### Fixed
 
 - Corrected the RTNR filename to match the repository’s canonical Markdown format.
+- Updated document path references to reflect the current repository structure.
 
 ---
 
@@ -116,6 +146,8 @@ The first release entry should be added only after:
 3. Required revisions are complete.
 4. Publication Status is `READY FOR RELEASE`.
 5. A GitHub Release is actually created.
+
+The existence of a document or its designation as a current version does not, by itself, establish that a release has been approved or published.
 
 ---
 
