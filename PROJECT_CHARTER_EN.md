@@ -194,13 +194,13 @@ The version and publication status of this Charter must reflect its actual revie
 
 ## 14. Closing Statement
 
-> Observe carefully.  
+> Observe carefully.
 >
-> Document faithfully.  
+> Document faithfully.
 >
-> Preserve context.  
+> Preserve context.
 >
-> Publish transparently.  
+> Publish transparently.
 >
 > Keep conclusions open.
 
